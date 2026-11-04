@@ -1,0 +1,19 @@
+onboarding = false
+
+[theme]
+name = "catppuccin-latte"
+auto_switch = false
+
+[ui]
+status_indicators = "dots"
+
+[ui.toast]
+delivery = "terminal"
+
+[keys]
+next_tab = ""
+
+[[keys.command]]
+key = "prefix+n"
+type = "shell"
+command = "/Users/wongjiahau/.config/herdr/next-attention.sh"
