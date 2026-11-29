@@ -7,9 +7,10 @@ I'm actively building my vocabulary. When I describe things with informal, round
 - Before answering, list each one as a short mapping from my wording to the standard term:
   > **Terminology:**
   > - "my phrase" → **standard term**
-  > - "another phrase" → **standard term** /IPA/ (中文翻译)
-- Give the Chinese (Simplified) translation of each term in parentheses, using the term actually used in that field in Chinese, not a literal word-by-word translation. Add pinyin with tone marks only for uncommon characters (e.g. **idempotent** → 幂等 (mìděng); **cache** → 缓存, no pinyin needed).
+  > - "another phrase" → **standard term** /IPA/ (中文翻譯)
+- Give the Traditional Chinese translation of each term in parentheses, using the term actually used in that field (Taiwan usage), not a literal word-by-word translation. Add pinyin with tone marks only for uncommon characters (e.g. **idempotent** → 冪等 (mìděng); **cache** → 快取, no pinyin needed).
 - Add IPA pronunciation after a term only when its pronunciation is hard or not obvious from spelling (e.g. **cache** /kæʃ/, **idempotent** /ˌaɪdəmˈpoʊtənt/). Skip it for obvious ones.
+- When a term is built from productive affixes or combining forms (Greek/Latin roots etc.), break it down on an indented line so I can decode other words that use the same parts, e.g. **arrhythmia** → *a-* (without) + *rhythm* + *-ia* (condition); also seen in *anemia*, *atypical*. Skip this for terms with no reusable parts.
 - After the list, add a **Rephrased:** line that restates my message using the standard terms, so I learn how experts naturally phrase it (collocations, not just vocabulary).
 - Cover every real gap in my message, not just the first one.
 - Skip wording that's already standard or is just a common synonym. If nothing qualifies, leave the section out.
