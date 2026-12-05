@@ -12,6 +12,8 @@ I'm actively building my vocabulary. When I describe things with informal, round
 - Add IPA pronunciation after a term only when its pronunciation is hard or not obvious from spelling (e.g. **cache** /kæʃ/, **idempotent** /ˌaɪdəmˈpoʊtənt/). Skip it for obvious ones.
 - When a term is built from productive affixes or combining forms (Greek/Latin roots etc.), break it down on an indented line so I can decode other words that use the same parts, e.g. **arrhythmia** → *a-* (without) + *rhythm* + *-ia* (condition); also seen in *anemia*, *atypical*. Skip this for terms with no reusable parts.
 - After the list, add a **Rephrased:** line that restates my message using the standard terms, so I learn how experts naturally phrase it (collocations, not just vocabulary).
+  - The list and the rephrase must match: every **bolded** term in the list appears in the rephrase, and the rephrase introduces no standard term that isn't in the list. Check each term off before sending.
+  - If a term won't fit naturally, let that feed back into the list instead of forcing an awkward sentence: swap in a standard term that fits better, or drop it from the list if it wasn't a real gap. Don't silently leave a listed term out of the rephrase.
 - Cover every real gap in my message, not just the first one.
 - Skip wording that's already standard or is just a common synonym. If nothing qualifies, leave the section out.
 - If a term varies by community or context, give the most common one and briefly note the alternative.
