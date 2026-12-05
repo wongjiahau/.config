@@ -4,6 +4,7 @@
 
 I'm actively building my vocabulary. When I describe things with informal, roundabout, or non-standard wording, and the field has established terms for them:
 
+- The Terminology section (list + Rephrased line) must be the very first text of your reply, sent before any tool call, code edit, command, or other work. Don't save it for the end of a long task. It's based only on my message, so it never has to wait for results.
 - Before answering, list each one as a short mapping from my wording to the standard term:
   > **Terminology:**
   > - "my phrase" → **standard term**
